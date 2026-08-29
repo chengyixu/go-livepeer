@@ -65,3 +65,8 @@ other resources:
 - ✍ [The Livepeer Blog](https://medium.com/livepeer-blog)
 - 💬 [The Livepeer Chat](https://discord.gg/livepeer)
 - ❓ [The Livepeer Forum](https://forum.livepeer.org/)
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
